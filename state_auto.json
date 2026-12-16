@@ -3,9 +3,9 @@
   "consecutive_losses": 0,
   "locked_until": null,
   "last_signal": "LONG",
-  "last_heartbeat_ts": "2026-12-15T08:20:57.231026+00:00",
+  "last_heartbeat_ts": "2026-12-16T03:50:27.386384+00:00",
   "last_htf_state": [
-    -1,
+    1,
     -1
   ]
 }
