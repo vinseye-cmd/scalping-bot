@@ -1,17 +1,9 @@
 {
-  "position": {
-    "id": "6b34b22b770ad42ff34569e3",
-    "side": "short",
-    "entry": 48540.61755,
-    "sl": 48871.2,
-    "tp": 48543.5,
-    "halfway": 48542.06,
-    "be_active": false
-  },
+  "position": null,
   "consecutive_losses": 0,
   "locked_until": null,
   "last_signal": "SHORT",
-  "last_heartbeat_ts": "2026-12-30T07:26:32.639964+00:00",
+  "last_heartbeat_ts": "2026-12-30T15:29:52.850251+00:00",
   "last_htf_state": [
     -1,
     -1
